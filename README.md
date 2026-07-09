@@ -1,17 +1,36 @@
-# qurban_app
+# APP-TabunganQurban - UAS ISNAN SETIADI (23040051)
 
-A new Flutter project.
+A Flutter application for managing Qurban savings, built as a university final project.
+
+## Project Overview
+
+- App Name: Tabungan Qurban
+- Developer: Isnan Setiadi
+- Student ID: 23040051
+- Purpose: Track Qurban savings, manage user accounts, and support admin workflows.
+
+## Key Features
+
+- User authentication and login flow
+- Admin dashboard and reporting screens
+- Supabase integration support files included
+- Cross-platform Flutter app (Android, iOS, web, desktop)
+
+## Repository Contents
+
+- `lib/` - Flutter source code
+- `android/`, `ios/`, `linux/`, `macos/`, `web/`, `windows/` - platform folders
+- `test/` - unit and widget tests
+- `pubspec.yaml` - dependencies and metadata
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Install Flutter SDK: https://flutter.dev/docs/get-started/install
+2. Open the project in your preferred IDE.
+3. Run `flutter pub get` to fetch dependencies.
+4. Start the app with `flutter run`.
 
-A few resources to get you started if this is your first Flutter project:
+## Notes
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
-# APP-TabunganQurban---UAS-ISNAN-SETIADI-23040051
+- This repository was initialized and pushed to GitHub from the local workspace.
+- Existing GitHub remote: `https://github.com/NanTechID/APP-TabunganQurban---UAS-ISNAN-SETIADI-23040051.git`
