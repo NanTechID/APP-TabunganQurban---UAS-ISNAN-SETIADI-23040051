@@ -122,6 +122,47 @@ Dashboard menampilkan informasi seperti:
 
 ---
 
+---
+# 🗄️ Database Supabase
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <b>Announcement Table</b><br><br>
+      <img src="https://github.com/user-attachments/assets/1acadd62-e4cf-4435-8d4b-926d43a366d8" width="100%">
+    </td>
+    <td align="center" width="50%">
+      <b>Families Table</b><br><br>
+      <img src="https://github.com/user-attachments/assets/44c82f19-7360-43ed-92e6-3d354671175f" width="100%">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <b>Family Balance Table</b><br><br>
+      <img src="https://github.com/user-attachments/assets/c2c72b34-fa24-4e59-867b-d20cd1013e23" width="100%">
+    </td>
+    <td align="center">
+      <b>Transaction Summary Table</b><br><br>
+      <img src="https://github.com/user-attachments/assets/e8778290-a885-42d4-a802-9e931ea1dbbd" width="100%">
+    </td>
+  </tr>
+
+  <tr>
+    <td align="center">
+      <b>Transactions Table</b><br><br>
+      <img src="https://github.com/user-attachments/assets/5046300e-0a4b-4040-8f57-2b9a8bedbec7" width="100%">
+    </td>
+    <td align="center">
+      <b>Users Table</b><br><br>
+      <img src="https://github.com/user-attachments/assets/087b94b4-26c3-4701-bab1-c22a01059b2b" width="100%">
+    </td>
+  </tr>
+</table>
+
+
+
+
 # 🛠️ Teknologi
 
 | Teknologi | Keterangan |
